@@ -1,2 +1,2 @@
-# Career-Guidance-System-
-Career Compass is a web-based career guidance system developed using Python (Flask) and MySQL. It helps students and freshers with career recommendations, resume analysis, job suggestions, AI chatbot support, course management, and college admission prediction, providing a personalized platform for career planning and skill development.
+# Career-Guidance-System
+A web-based application that helps users explore career paths, courses, and interview preparation resources. The platform also includes a resume analyzer that provides ATS score and feedback to help users improve their resumes.
